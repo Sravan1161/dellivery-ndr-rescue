@@ -1,11 +1,11 @@
-<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>NDR ops console</title>
+<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1"><title>NDR ops console</title>
 <style>body{margin:0;font:14px system-ui;color:#1b1f23;background:#f6f7f9}header{padding:12px 16px;background:#14213d;color:#fff}
 #kpis{display:flex;flex-wrap:wrap;gap:8px;padding:12px}.k{background:#fff;border-radius:8px;padding:10px 14px}.k b{display:block;font-size:22px}
 main{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:12px;padding:0 12px 12px}@media(max-width:800px){main{grid-template-columns:1fr}}
 section{background:#fff;border-radius:8px;padding:12px;overflow:auto}table{width:100%;border-collapse:collapse}td,th{text-align:left;padding:6px;border-bottom:1px solid #eee}
 tbody tr{cursor:pointer}tr.sel{background:#e8f0fe}input,select,button{font:inherit;padding:6px}.m{margin:4px 0;padding:6px 10px;border-radius:8px;background:#f1f3f5;white-space:pre-wrap}
 .customer{background:#dcf8c6}.ops{background:#fff3cd}#tl{font-size:12px;color:#555}</style>
-<header><b>Dellivery NDR rescue</b></header><div id="kpis"></div><main>
+<header><b>Dellivery NDR rescue</b></header><div style="background:#fff3cd;color:#333;padding:8px 14px;font:13px system-ui">DEMO: student assignment with a fictional company, not affiliated with Delhivery or any courier. Test data only. Never enter real personal, password or payment details here.</div><div id="kpis"></div><main>
 <section><div id="filters"><input id="q" placeholder="Search AWB"> <select id="status"></select> <select id="reason"></select> <select id="language"></select>
 <input id="awb" placeholder="AWB to contact"> <button id="start">Start chat</button></div>
 <table><thead><tr><th>AWB<th>Brand<th>Reason<th>Lang<th>Status<th>Outcome</tr></thead><tbody id="rows"></tbody></table></section>

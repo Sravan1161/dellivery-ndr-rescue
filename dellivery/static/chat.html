@@ -1,9 +1,9 @@
-<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Delivery chat</title>
+<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Delivery chat</title>
 <style>body{margin:0;font:16px system-ui;background:#e5ddd5;display:flex;flex-direction:column;height:100dvh}
 header{background:#075e54;color:#fff;padding:14px}#log{flex:1;overflow:auto;padding:12px;display:flex;flex-direction:column;gap:8px}
 .m{max-width:80%;padding:8px 12px;border-radius:10px;background:#fff;white-space:pre-wrap}.customer{align-self:flex-end;background:#dcf8c6}
 form{display:flex;gap:8px;padding:8px}input{flex:1;padding:12px;border:0;border-radius:20px;font:inherit}button{border:0;border-radius:20px;padding:0 18px;background:#075e54;color:#fff}</style>
-<header>Dellivery delivery help</header><div id="log"></div>
+<header>Dellivery delivery help</header><div style="background:#fff3cd;color:#333;padding:8px 14px;font:13px system-ui">DEMO: student assignment with a fictional company, not affiliated with Delhivery or any courier. Test data only. Never enter real personal, password or payment details here.</div><div id="log"></div>
 <form><input id="t" autocomplete="off" placeholder="Type a message" required><button>Send</button></form>
 <script>
 const api="/api/chat/"+location.pathname.split("/").pop(), box=document.getElementById("log"), input=document.getElementById("t");
