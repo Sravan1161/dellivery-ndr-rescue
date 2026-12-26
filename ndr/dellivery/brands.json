@@ -1,0 +1,3 @@
+{
+  "default": {"actions": ["reattempt", "address", "prepaid", "rto"], "languages": ["en", "hi", "hinglish", "ta"], "support": "our support team"}
+}

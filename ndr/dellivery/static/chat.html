@@ -1,0 +1,17 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Delivery chat</title>
+<style>body{margin:0;font:16px system-ui;background:#e5ddd5;display:flex;flex-direction:column;height:100dvh}
+header{background:#075e54;color:#fff;padding:14px}#log{flex:1;overflow:auto;padding:12px;display:flex;flex-direction:column;gap:8px}
+.m{max-width:80%;padding:8px 12px;border-radius:10px;background:#fff;white-space:pre-wrap}.customer{align-self:flex-end;background:#dcf8c6}
+form{display:flex;gap:8px;padding:8px}input{flex:1;padding:12px;border:0;border-radius:20px;font:inherit}button{border:0;border-radius:20px;padding:0 18px;background:#075e54;color:#fff}</style>
+<header>Dellivery delivery help</header><div id="log"></div>
+<form><input id="t" autocomplete="off" placeholder="Type a message" required><button>Send</button></form>
+<script>
+const api="/api/chat/"+location.pathname.split("/").pop(), box=document.getElementById("log"), input=document.getElementById("t");
+let count=0;
+function show(ms){if(ms.length===count)return;count=ms.length;box.replaceChildren(...ms.map(m=>{const d=document.createElement("div");d.className="m "+m.who;d.textContent=m.text;return d}));box.scrollTop=box.scrollHeight}
+const load=()=>fetch(api).then(r=>r.json()).then(d=>show(d.messages));
+document.querySelector("form").onsubmit=async e=>{e.preventDefault();const text=input.value;input.value="";
+const r=await fetch(api,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({text})});
+if(r.ok)show((await r.json()).messages);else input.value=text};
+load();setInterval(load,3000);
+</script>
