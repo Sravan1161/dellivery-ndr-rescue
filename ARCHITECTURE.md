@@ -10,8 +10,8 @@ flowchart LR
   subgraph App["FastAPI app, one process"]
     P[Poller / webhook] --> A[Agent orchestrator]
     R[Reminder loop] --> A
-    A --> N[Rules: language and intent]
-    N -. unclear, masked .-> L[LLM classifier, optional]
+    A --> N["Rules: language and intent"]
+    N -.->|unclear, masked| L["LLM classifier, optional"]
     A --> K[TMS client: rate limit, retry, idempotency]
     A --> D[(SQLite: conversations, messages, events, opt-outs)]
     K --> W[(SQLite: write ledger)]
@@ -20,7 +20,7 @@ flowchart LR
   E <--> A
   O <--> A
   K <--> TMS
-  TMS -. ndr.created .-> P
+  TMS -.->|ndr created| P
   TMS --> P
 ```
 
