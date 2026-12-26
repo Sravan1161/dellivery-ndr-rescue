@@ -46,6 +46,6 @@ Real WhatsApp, voice calls, delivery-status feedback (true RTO rate), encryption
 Discovery note: [docs/discovery.md](docs/discovery.md)
 
 ## Sandbox status
-`POST /v1/sandbox/tenants` returned HTTP 500 for part of 26 Dec 2026; a key was obtained later that day. The deployed app was then run against the real sandbox: re-attempt, address update, prepaid switch and RTO were each recorded once in the shipment timeline (checked with `GET /v1/shipments/{awb}`). Opt-out was not checked there.
+`POST /v1/sandbox/tenants` returned HTTP 500 for part of 26 Dec 2026; a key was obtained later that day. The deployed app was then run against the real sandbox: re-attempt, address update, prepaid switch and RTO were each recorded once in the shipment timeline (checked with `GET /v1/shipments/{awb}`). Opt-out was also confirmed (`opted_out: true`), and the eval hooks completed a re-attempt conversation on the deployed app.
 
 Known limit: without a persistent disk, a restart loses local data, including the opt-out list.
