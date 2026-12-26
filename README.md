@@ -44,3 +44,6 @@ Messaging cost: about Rs 0.61 per rescued shipment at Rs 0.136 per message, excl
 Real WhatsApp, voice calls, delivery-status feedback (true RTO rate), encryption and retention of chat data.
 
 Discovery note: [docs/discovery.md](docs/discovery.md)
+
+## Sandbox status
+On 26 Dec 2026, `POST /v1/sandbox/tenants` returned HTTP 500 from about 1:35 PM to 2:27 PM IST, including 10 retries in a row and different tenant names. No sandbox key could be created, so the app has **not yet been run against the real TMS**. The deployed demo uses the built-in fake TMS (`TMS_FAKE=1`).
