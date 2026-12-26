@@ -9,7 +9,7 @@ Reaches customers after a failed COD delivery, fixes the problem on a WhatsApp-s
 ## Test logins
 | Screen | Login |
 |---|---|
-| Ops console `/` | any username; the password is given in the submission form, not in this public repo |
+| Ops console `/` | username `reviewer`, password `dellivery-demo-2026` (demo only, sandbox data) |
 | Customer chat `/chat/{id}` | no login; open it from the console ("Customer chat") |
 | Eval hooks `/api/eval/...` | no login; send your own sandbox key as `tms_api_key` (needs `EVAL_HOOKS=1`) |
 
