@@ -3,6 +3,7 @@
 Reaches customers after a failed COD delivery, fixes the problem on a WhatsApp-style chat, and writes the result back to the TMS.
 
 - Live app: https://dellivery-ndr-rescue-7zr4.onrender.com
+- > Chrome may show a "Dangerous site" warning, probably because the fictional name resembles a real courier. A review has been requested from Google. This demo uses test data only.
 - Architecture: [ARCHITECTURE.md](ARCHITECTURE.md)
 - Discovery note: [docs/discovery.md](docs/discovery.md)
 
